@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/pranavddasari/LeetCode/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/pranavddasari/LeetCode/tree/main/0009-palindrome-number/) | Easy |
+| [0204-count-primes](https://github.com/pranavddasari/LeetCode/tree/main/0204-count-primes/) | Medium |
 | [0509-fibonacci-number](https://github.com/pranavddasari/LeetCode/tree/main/0509-fibonacci-number/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -34,6 +35,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/pranavddasari/LeetCode/tree/main/0001-two-sum/) | Easy |
+| [0204-count-primes](https://github.com/pranavddasari/LeetCode/tree/main/0204-count-primes/) | Medium |
 | [0217-contains-duplicate](https://github.com/pranavddasari/LeetCode/tree/main/0217-contains-duplicate/) | Easy |
 | [0705-design-hashset](https://github.com/pranavddasari/LeetCode/tree/main/0705-design-hashset/) | Easy |
 | [1929-concatenation-of-array](https://github.com/pranavddasari/LeetCode/tree/main/1929-concatenation-of-array/) | Easy |
@@ -65,4 +67,24 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0217-contains-duplicate](https://github.com/pranavddasari/LeetCode/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/pranavddasari/LeetCode/tree/main/0242-valid-anagram/) | Easy |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/pranavddasari/LeetCode/tree/main/0204-count-primes/) | Medium |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/pranavddasari/LeetCode/tree/main/0204-count-primes/) | Medium |
+## Primality Test
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/pranavddasari/LeetCode/tree/main/0204-count-primes/) | Medium |
+## Sieve Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/pranavddasari/LeetCode/tree/main/0204-count-primes/) | Medium |
+## Prime Number Sieve
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/pranavddasari/LeetCode/tree/main/0204-count-primes/) | Medium |
 <!---LeetCode Topics End-->
