@@ -1,24 +1,20 @@
 class Solution {
 public:
     bool isPalindrome(string s) {
+        vector<char> in;
         int l = s.length();
-        string t;
         for(int i = 0; i<l; i++)
         {
             if(isalnum(s[i]))
             {
-                t+= tolower(s[i]);
+                in.emplace_back(tolower(s[i]));
             }
         }
-        int len = t.length();
-        int h = len/2;
-        for(int i = 0; i<h; i++)
+        vector<char> rev;
+        for(auto it = in.rbegin(); it != in.rend(); ++it)
         {
-            if(t[i] != t[len-1-i])
-            {
-                return false;
-            }
+            rev.emplace_back(*it);
         }
-        return true;
+        return (in == rev);
     }
 };
