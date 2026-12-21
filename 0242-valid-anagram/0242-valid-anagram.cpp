@@ -1,27 +1,20 @@
 class Solution {
 public:
     bool isAnagram(string s, string t) {
-        if(t.length() != s.length())
+        unordered_map<char, int> sm;
+        unordered_map<char, int> tm;
+        for(char c:s)
         {
-            return false;
+            sm[c]++;
         }
-        unordered_map<char, int> freq1;
-        unordered_map<char, int> freq2;
-        for(char x : s)
+        for(char c:t)
         {
-            freq1[x]++;
+            tm[c]++;
         }
-        for(char x : t)
-        {
-            freq2[x]++;
-        }
-        if(freq1 == freq2)
+        if(sm == tm)
         {
             return true;
         }
-        else
-        {
-            return false;
-        }
+        return false;
     }
 };
