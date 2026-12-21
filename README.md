@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/pranavddasari/LeetCode/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/pranavddasari/LeetCode/tree/main/0009-palindrome-number/) | Easy |
+| [0189-rotate-array](https://github.com/pranavddasari/LeetCode/tree/main/0189-rotate-array/) | Medium |
 | [0204-count-primes](https://github.com/pranavddasari/LeetCode/tree/main/0204-count-primes/) | Medium |
 | [0507-perfect-number](https://github.com/pranavddasari/LeetCode/tree/main/0507-perfect-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/pranavddasari/LeetCode/tree/main/0509-fibonacci-number/) | Easy |
@@ -28,6 +29,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0125-valid-palindrome](https://github.com/pranavddasari/LeetCode/tree/main/0125-valid-palindrome/) | Easy |
+| [0189-rotate-array](https://github.com/pranavddasari/LeetCode/tree/main/0189-rotate-array/) | Medium |
 | [0344-reverse-string](https://github.com/pranavddasari/LeetCode/tree/main/0344-reverse-string/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -45,6 +47,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0001-two-sum](https://github.com/pranavddasari/LeetCode/tree/main/0001-two-sum/) | Easy |
 | [0014-longest-common-prefix](https://github.com/pranavddasari/LeetCode/tree/main/0014-longest-common-prefix/) | Easy |
+| [0189-rotate-array](https://github.com/pranavddasari/LeetCode/tree/main/0189-rotate-array/) | Medium |
 | [0204-count-primes](https://github.com/pranavddasari/LeetCode/tree/main/0204-count-primes/) | Medium |
 | [0217-contains-duplicate](https://github.com/pranavddasari/LeetCode/tree/main/0217-contains-duplicate/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/pranavddasari/LeetCode/tree/main/0485-max-consecutive-ones/) | Easy |
