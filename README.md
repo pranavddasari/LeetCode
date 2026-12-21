@@ -48,6 +48,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0204-count-primes](https://github.com/pranavddasari/LeetCode/tree/main/0204-count-primes/) | Medium |
 | [0217-contains-duplicate](https://github.com/pranavddasari/LeetCode/tree/main/0217-contains-duplicate/) | Easy |
 | [0705-design-hashset](https://github.com/pranavddasari/LeetCode/tree/main/0705-design-hashset/) | Easy |
+| [1752-check-if-array-is-sorted-and-rotated](https://github.com/pranavddasari/LeetCode/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [1929-concatenation-of-array](https://github.com/pranavddasari/LeetCode/tree/main/1929-concatenation-of-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
